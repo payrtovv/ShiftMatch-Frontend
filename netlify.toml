@@ -1,0 +1,9 @@
+# Para el repositorio independiente del frontend (package.json en su raíz).
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+# Define VITE_API_URL en Netlify. El fallback de React Router está en public/_redirects.
